@@ -1,0 +1,35 @@
+.divFlex{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.ahmer{
+    border: none;
+    background-color: transparent;
+    font-weight: bold;
+    text-decoration: underline;
+    color: red;
+}
+
+.akhther{
+    border: none;
+    background-color: transparent;
+    font-weight: bold;
+    text-decoration: underline;
+    color: green;
+}
+#addm{
+    display: flex;
+    justify-content: right; 
+    margin-top: 20px;
+    margin-bottom: 10px;
+}   
+#filterm{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
